@@ -69,7 +69,7 @@ ne démarre que lorsque toute la vague N est synchronisée **et** en bonne sant�
 
 | Service | Rôle |
 |---|---|
-| **Authentik** | Fournisseur d'identité unique (OIDC) pour ArgoCD, Backstage, Grafana, n8n et l'application saveit |
+| **Authentik** | Fournisseur d'identité unique (OIDC) pour ArgoCD, Backstage, Grafana, n8n et l'application signetly |
 | **CloudNativePG** | Bases PostgreSQL gérées par un opérateur, journaux (WAL) archivés en continu sur B2 : restauration à la seconde près |
 | **Velero** | Sauvegarde quotidienne des objets Kubernetes vers B2, et des ressources Crossplane toutes les 6 h |
 | **talos-backup** | Snapshot etcd quotidien vers B2 : la seule copie de l'état du cluster hors de Hetzner |

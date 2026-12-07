@@ -69,7 +69,7 @@ starts only once all of wave N is synced **and** healthy.
 
 | Service | Role |
 |---|---|
-| **Authentik** | Single identity provider (OIDC) for ArgoCD, Backstage, Grafana, n8n and the saveit application |
+| **Authentik** | Single identity provider (OIDC) for ArgoCD, Backstage, Grafana, n8n and the signetly application |
 | **CloudNativePG** | PostgreSQL databases managed by an operator, write-ahead logs (WAL) archived continuously to B2: restore to the second |
 | **Velero** | Daily backup of Kubernetes objects to B2, and of Crossplane resources every 6 h |
 | **talos-backup** | Daily etcd snapshot to B2: the only copy of the cluster state outside Hetzner |
