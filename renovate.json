@@ -11,6 +11,9 @@
   "dependencyDashboardTitle": "Dependency Dashboard",
   
   "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["security"]
+  },
   "schedule": [
     "before 5am on monday"
   ],
@@ -30,12 +33,6 @@
     {
       "description": "Automerge non-major updates",
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
-      "automerge": false
-    },
-    {
-      "description": "Security updates",
-      "matchUpdateTypes": ["security"],
-      "labels": ["security"],
       "automerge": false
     }
   ]
